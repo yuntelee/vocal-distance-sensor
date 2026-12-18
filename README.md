@@ -2,7 +2,7 @@
 
 A screenless, microphone-mountable ultrasonic distance sensor built to help vocalists maintain consistent mic positioning across takes.
 
-## Why This Exists
+## About
 Microphone distance directly shapes vocal tone through the proximity effect and direct-to-room sound ratio. Instead of forcing a singer to read numbers off a screen mid-take, this device delivers peripheral, tactile-first feedback: press one physical button to lock in your target distance, then track drift out of the corner of your eye via color and LED position.
 
 ## How It Works
